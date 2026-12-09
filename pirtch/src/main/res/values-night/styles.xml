@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+	<style name="Theme.Pirtch.AutoLightDark" parent="Theme.Pirtch.Dark"/>
+	<style name="Theme.Pirtch.AutoLightDark.MediumContrast" parent="Theme.Pirtch.Dark.MediumContrast"/>
+	<style name="Theme.Pirtch.AutoLightDark.HighContrast" parent="Theme.Pirtch.Dark.HighContrast"/>
+	<style name="Theme.Pirtch.AutoLightDark.Masterial" parent="Theme.Pirtch.Dark.Masterial"/>
+	<style name="Theme.Pirtch.AutoLightDark.MediumContrast.Masterial" parent="Theme.Pirtch.Dark.MediumContrast.Masterial"/>
+	<style name="Theme.Pirtch.AutoLightDark.HighContrast.Masterial" parent="Theme.Pirtch.Dark.HighContrast.Masterial"/>
+</resources>

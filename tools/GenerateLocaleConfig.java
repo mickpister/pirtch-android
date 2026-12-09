@@ -6,11 +6,11 @@ import java.util.stream.*;
 
 public class GenerateLocaleConfig{
 	public static void main(String[] args) throws IOException{
-		File dir=new File("../mastodon/src/main/res/");
+		File dir=new File("../pirtch/src/main/res/");
 		if(!dir.exists())
-			dir=new File("mastodon/src/main/res");
+			dir=new File("pirtch/src/main/res");
 		if(!dir.exists())
-			throw new RuntimeException("Please run from project directory (can't find mastodon/src/main/res)");
+			throw new RuntimeException("Please run from project directory (can't find pirtch/src/main/res)");
 
 		ArrayList<String> locales=new ArrayList<>(), rawLocales=new ArrayList<>();
 		locales.add("en");

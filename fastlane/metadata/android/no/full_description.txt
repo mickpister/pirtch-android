@@ -1,6 +1,6 @@
-Mastodon er den beste måten å følge med på hva som skjer. Følg hvem som helst i fødiverset og se alt i kronologisk rekkefølge. Ingen algoritmer, reklamer eller klikkjag.
+Pirtch er den beste måten å følge med på hva som skjer. Følg hvem som helst i fødiverset og se alt i kronologisk rekkefølge. Ingen algoritmer, reklamer eller klikkjag.
 
-Dette er den offisielle Android-appen for Mastodon. Den er superrask, og har et vakkert design, ikke bare for å være kraftig, men også være lett å bruke. I vår app kan du:
+Dette er den offisielle Android-appen for Pirtch. Den er superrask, og har et vakkert design, ikke bare for å være kraftig, men også være lett å bruke. I vår app kan du:
 
 UTFORSKE
 
@@ -25,7 +25,7 @@ Filtrer ord eller uttrykk for å styre hva du ser og ikke ser
 OG MER!
 
 ■ A beautiful theme that adapts to your personalized color scheme, light or dark
-■ Share and scan QR codes to quickly exchange Mastodon profiles with others
+■ Share and scan QR codes to quickly exchange Pirtch profiles with others
 ■ Login and switch between multiple accounts
 ■ Get notified when a specific person posts with the bell button
 ■ No spoilers! You can put your posts behind content warnings
@@ -34,13 +34,13 @@ A POWERFUL PUBLISHING PLATFORM
 
 You no longer have to try and appease an opaque algorithm that decides if your friends are going to see what you posted. If they follow you, they’ll see it.
 
-If you publish it to the open web, it’s accessible on the open web. You can safely share links to Mastodon in the knowledge that anyone will be able to read them without logging in.
+If you publish it to the open web, it’s accessible on the open web. You can safely share links to Pirtch in the knowledge that anyone will be able to read them without logging in.
 
-Between threads, polls, high quality images, videos, audio, and content warnings, Mastodon offers plenty of ways to express yourself in a way that suits you.
+Between threads, polls, high quality images, videos, audio, and content warnings, Pirtch offers plenty of ways to express yourself in a way that suits you.
 
 A POWERFUL READING PLATFORM
 
-We don’t need to show you ads, so we don’t need to keep you in our app. Mastodon has the richest selection of 3rd party apps and integrations so you can choose the experience that fits you best. 
+We don’t need to show you ads, so we don’t need to keep you in our app. Pirtch has the richest selection of 3rd party apps and integrations so you can choose the experience that fits you best. 
 
 Thanks to the chronological home feed, it’s easy to tell when you’ve caught up on all updates and can move on to something else.
 
@@ -48,14 +48,14 @@ No need to worry that a misclick will ruin your recommendations forever. We don�
 
 PROTOCOLS, NOT PLATFORMS
 
-Mastodon is not like a traditional social media platform, but is built on a decentralized protocol. You can sign up on our official server, or choose a 3rd party to host your data and moderate your experience.
+Pirtch is not like a traditional social media platform, but is built on a decentralized protocol. You can sign up on our official server, or choose a 3rd party to host your data and moderate your experience.
 
-Thanks to the common protocol, no matter what you choose, you can communicate seamlessly with people on other Mastodon servers. But there’s more: With just one account, you can communicate with people from other fediverse platforms.
+Thanks to the common protocol, no matter what you choose, you can communicate seamlessly with people on other Pirtch servers. But there’s more: With just one account, you can communicate with people from other fediverse platforms.
 
-Not happy with your choice? You can always switch to a different Mastodon server while taking your followers with you. For advanced users, you can even host your data on your own infrastructure, since Mastodon is open-source.
+Not happy with your choice? You can always switch to a different Pirtch server while taking your followers with you. For advanced users, you can even host your data on your own infrastructure, since Pirtch is open-source.
 
 NON-PROFIT IN NATURE
 
-Mastodon is a registered non-profit in the US and Germany. We are not motivated by extracting monetary value from the platform, but by what’s best for the platform.
+Pirtch is a registered non-profit in the US and Germany. We are not motivated by extracting monetary value from the platform, but by what’s best for the platform.
 
 AS FEATURED IN: TIME, Forbes, Wired, The Guardian, CNN, The Verge, TechCrunch, Financial Times, Gizmodo, PCMAG.com, and more.

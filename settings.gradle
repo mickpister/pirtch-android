@@ -6,5 +6,5 @@ dependencyResolutionManagement {
 		mavenLocal()
 	}
 }
-rootProject.name = "Mastodon"
-include ':mastodon'
+rootProject.name = "Pirtch"
+include ':pirtch'

@@ -20,7 +20,7 @@ public class VerifyTranslatedStringFormatting{
 		factory.setNamespaceAware(false);
 		DocumentBuilder builder=factory.newDocumentBuilder();
 		Document doc;
-		try(FileInputStream in=new FileInputStream("mastodon/src/main/res/values/strings.xml")){
+		try(FileInputStream in=new FileInputStream("pirtch/src/main/res/values/strings.xml")){
 			doc=builder.parse(in);
 		}
 		NodeList list=doc.getDocumentElement().getChildNodes(); // why does this stupid NodeList thing exist at all?
@@ -44,7 +44,7 @@ public class VerifyTranslatedStringFormatting{
 				placeholdersInStrings.put(name, placeholders);
 			}
 		}
-		for(File file:new File("mastodon/src/main/res").listFiles()){
+		for(File file:new File("pirtch/src/main/res").listFiles()){
 			if(file.getName().startsWith("values-")){
 				File stringsXml=new File(file, "strings.xml");
 				if(stringsXml.exists()){

@@ -35,7 +35,7 @@ jobs:
 
       - name: Prepare Gradle environment
         run: |
-          echo "apply from: 'ci_signing.gradle'" >> mastodon/build.gradle
+          echo "apply from: 'ci_signing.gradle'" >> pirtch/build.gradle
           echo "sdk.dir=$ANDROID_SDK_ROOT" > local.properties
 
       - name: Remove translations from fastlane metadata
