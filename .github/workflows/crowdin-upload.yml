@@ -5,7 +5,7 @@ on:
     branches:
       - "master"
     paths:
-      - mastodon/src/main/res/values/strings.xml
+      - pirtch/src/main/res/values/strings.xml
   workflow_dispatch:
 
 permissions:

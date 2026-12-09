@@ -1,6 +1,6 @@
-„Mastodon“ – tai geriausias būdas sekti, kas vyksta. Sekite bet kurį asmenį visoje fediversoje ir žiūrėkite viską chronologine tvarka. Jokių algoritmų, reklamų ar tyčinių paspaudimų.
+„Pirtch“ – tai geriausias būdas sekti, kas vyksta. Sekite bet kurį asmenį visoje fediversoje ir žiūrėkite viską chronologine tvarka. Jokių algoritmų, reklamų ar tyčinių paspaudimų.
 
-Tai – oficiali „Mastodon“, skirto „Android“ programėlė. Ji yra labai sparti ir nuostabiai graži, sukurta taip, kad būtų ne tik galinga, bet ir paprasta naudoti. Mūsų programėlėje galima:
+Tai – oficiali „Pirtch“, skirto „Android“ programėlė. Ji yra labai sparti ir nuostabiai graži, sukurta taip, kad būtų ne tik galinga, bet ir paprasta naudoti. Mūsų programėlėje galima:
 
 NARŠYTI
 
@@ -25,7 +25,7 @@ KURUOTI
 IR DAUGIAU!
 
 ■ Graži tema, kuri prisitaiko prie jūsų asmeninės spalvų schemos, šviesios arba tamsios.
-■ Bendrinkite ir nuskenuokite QR kodus, kad galėtumėte greitai keistis „Mastodon“ profiliais su kitais.
+■ Bendrinkite ir nuskenuokite QR kodus, kad galėtumėte greitai keistis „Pirtch“ profiliais su kitais.
 ■ Prisijunkite ir perjunkite kelias paskyras.
 ■ Gaukite pranešimą, kai tam tikras asmuo paskelbia įrašą, su varpelio mygtuką.
 ■ Jokių spoilerių! Savo įrašus galite uždėti už turinio įspėjimų.
@@ -34,13 +34,13 @@ GALINGA SKELBIMO PLATFORMA
 
 Jums nebereikia bandyti įtikti neskaidriam algoritmui, kuris sprendžia, ar draugai pamatys tai, ką paskelbėte. Jei jie jus seka, jie tai matys.
 
-Jei ją paskelbsite atvirajame internete, ji prieinama atvirajame internete. Galite drąsiai bendrinti nuorodomis į „Mastodon“, žinodami, kad bet kas galės jas perskaityti neprisijungę.
+Jei ją paskelbsite atvirajame internete, ji prieinama atvirajame internete. Galite drąsiai bendrinti nuorodomis į „Pirtch“, žinodami, kad bet kas galės jas perskaityti neprisijungę.
 
-Tarp gijų, apklausų, aukštos kokybės vaizdų, vaizdo ir garso įrašų bei turinio įspėjimų „Mastodon“ siūlo daugybę būdų išreikšti save tinkamu būdu.
+Tarp gijų, apklausų, aukštos kokybės vaizdų, vaizdo ir garso įrašų bei turinio įspėjimų „Pirtch“ siūlo daugybę būdų išreikšti save tinkamu būdu.
 
 GALINGA SKAITYMO PLATFORMA
 
-Mums nereikia rodyti reklamų, todėl mums nereikia jūsų laikyti savo programėlėje. „Mastodon“ turi gausiausią trečiųjų šalių programėlių ir integracijų pasirinkimą, tad galite pasirinkti tau tinkamiausią patirtį. 
+Mums nereikia rodyti reklamų, todėl mums nereikia jūsų laikyti savo programėlėje. „Pirtch“ turi gausiausią trečiųjų šalių programėlių ir integracijų pasirinkimą, tad galite pasirinkti tau tinkamiausią patirtį. 
 
 Dėl chronologinio pagrindinio srauto lengva nustatyti, kada jau pasiekėte visas naujienas ir galite pereiti prie ko nors kito.
 
@@ -48,14 +48,14 @@ Nereikia nerimauti, kad neteisingas spustelėjimas sugadins jūsų rekomendacija
 
 PROTOKOLAI, O NE PLATFORMOS
 
-„Mastodon“ nėra panaši į tradicinę socialinės medijos platformą, bet sukurta pagal decentralizuotą protokolą. Galite užsiregistruoti mūsų oficialiame serveryje arba pasirinkti trečiąją šalį, kuri patalpins jūsų duomenis ir palengvins patirtį.
+„Pirtch“ nėra panaši į tradicinę socialinės medijos platformą, bet sukurta pagal decentralizuotą protokolą. Galite užsiregistruoti mūsų oficialiame serveryje arba pasirinkti trečiąją šalį, kuri patalpins jūsų duomenis ir palengvins patirtį.
 
-Dėl bendro protokolo, nesvarbu, ką pasirinktumėte, galite sklandžiai bendrauti su asmenimis kituose „Mastodon“ serveriuose. Bet yra ir daugiau: su tik viena paskyra galite bendrauti su asmenimis iš kitų fediversų platformų.
+Dėl bendro protokolo, nesvarbu, ką pasirinktumėte, galite sklandžiai bendrauti su asmenimis kituose „Pirtch“ serveriuose. Bet yra ir daugiau: su tik viena paskyra galite bendrauti su asmenimis iš kitų fediversų platformų.
 
-Nepatenkinti savo pasirinkimu? Visada galite pereiti į kitą „Mastodon“ serverį ir kartu su savimi pasiimti sekėjus. Patyrę naudotojai gali net talpinti duomenis savo infrastruktūroje, nes „Mastodon“ yra atvirojo kodo.
+Nepatenkinti savo pasirinkimu? Visada galite pereiti į kitą „Pirtch“ serverį ir kartu su savimi pasiimti sekėjus. Patyrę naudotojai gali net talpinti duomenis savo infrastruktūroje, nes „Pirtch“ yra atvirojo kodo.
 
 NE PELNO SIEKIANTIS POBŪDIS
 
-„Mastodon“ registruota ne pelno siekianti organizacija JAV ir Vokietijoje. Mūsų motyvacija – tai ne išgauti iš platformos piniginę vertę, o tai, kas geriausia platformai.
+„Pirtch“ registruota ne pelno siekianti organizacija JAV ir Vokietijoje. Mūsų motyvacija – tai ne išgauti iš platformos piniginę vertę, o tai, kas geriausia platformai.
 
 KAIP PARODYTA: „TIME“, „Forbes“, „Wired“, „The Guardian“, „CNN“, „The Verge“, „TechCrunch“, „Financial Times“, „Gizmodo“, „PCMAG.com“ ir daugiau.

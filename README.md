@@ -1,4 +1,6 @@
-# Mastodon for Android
+# Pirtch for Android
+
+Pirtch for Android is a fork of [Mastodon for Android](https://github.com/mastodon/mastodon-android).
 
 [![Crowdin](https://badges.crowdin.net/mastodon-for-android/localized.svg)](https://crowdin.com/project/mastodon-for-android)
 
@@ -13,13 +15,13 @@ You can also get the APK from the [the Releases section](https://github.com/mast
 
 ## Introduction
 
-This is the repository for the official Android app for Mastodon.
+This is the repository for the official Android app for Pirtch.
 
-Please note that this app is intended to be used with Mastodon servers. Our team does not have bandwidth to ensure compatibility with other server software, which means that unsolicited pull requests focused on that goal will most likely be closed.
+Please note that this app is intended to be used with Pirtch servers. Our team does not have bandwidth to ensure compatibility with other server software, which means that unsolicited pull requests focused on that goal will most likely be closed.
 
 ## Contributing
 
-First, please read the Mastodon project [Contributing guide](https://github.com/mastodon/.github/blob/main/CONTRIBUTING.md).
+First, please read the Pirtch project [Contributing guide](https://github.com/mastodon/.github/blob/main/CONTRIBUTING.md).
 
 Note that user interface changes for our official apps are carried out through a design process that involves core team review - most changes of this kind will not be accepted as community contributions; if they are accepted, they will take time to go through this review.
 

@@ -1,6 +1,6 @@
-Mastodon olan biteni takip etmenin en iyi yoludur. Fediverse ağındaki herhangi birini takip edin ve her şeyi kronolojik sırayla görün. Hem de herhangi bir algoritma, reklam veya tık tuzağı olmadan.
+Pirtch olan biteni takip etmenin en iyi yoludur. Fediverse ağındaki herhangi birini takip edin ve her şeyi kronolojik sırayla görün. Hem de herhangi bir algoritma, reklam veya tık tuzağı olmadan.
 
-Mastodon'un resmî Android uygulamasına hoş geldiniz. Sadece güçlü değil aynı zamanda kullanımı kolay olacak şekilde tasarlanmış, son derece hızlı ve şaşırtıcı derecede güzel. Uygulamamızda yapabileceğiniz şeyler:
+Pirtch'un resmî Android uygulamasına hoş geldiniz. Sadece güçlü değil aynı zamanda kullanımı kolay olacak şekilde tasarlanmış, son derece hızlı ve şaşırtıcı derecede güzel. Uygulamamızda yapabileceğiniz şeyler:
 
 OLUŞTURUN
 
@@ -25,7 +25,7 @@ KEŞFEDİN
 VE DAHA FAZLASINI YAPIN!
 
 Kişiselleştirilmiş renk düzeninize, aydınlık veya karanlık temaya uyum sağlayan zarif bir görünüm
-■ Mastodon profillerini başkalarıyla hızlıca paylaşmak için QR kodlarını paylaşın ve tarayın
+■ Pirtch profillerini başkalarıyla hızlıca paylaşmak için QR kodlarını paylaşın ve tarayın
 ■ Giriş yapın ve birden fazla hesap arasında geçiş yapın
 ■ Zil butonu ile belirli bir kişi paylaşım yaptığında bildirim alın
 ■ Sürprizbozanlar yok! Gönderilerinizin önüne içerik uyarıları koyabilirsiniz
@@ -34,7 +34,7 @@ GÜÇLÜ BIR YAYINCILIK PLATFORMU
 
 Artık paylaştıklarınızı arkadaşlarınızın görüp görmeyeceğine karar veren ve şeffaf olmayan bir algoritmayı memnun etmeye çalışmak zorunda değilsiniz. Sizi takip ediyorlarsa, paylaşımlarınızı görürler.
 
-Eğer gönderilerinizi açık web'de paylaşırsanız, açık web'den erişilebilir olur. Herkesin giriş yapmadan okuyabileceğinden emin olarak Mastodon bağlantılarını güvenle paylaşabilirsiniz.
+Eğer gönderilerinizi açık web'de paylaşırsanız, açık web'den erişilebilir olur. Herkesin giriş yapmadan okuyabileceğinden emin olarak Pirtch bağlantılarını güvenle paylaşabilirsiniz.
 
 Başlıklar, anketler, yüksek kaliteli görüntüler, videolar, sesler ve içerik uyarıları arasında, kendinizi size uygun bir şekilde ifade etmenin birçok yolunu sunar.
 
@@ -56,6 +56,6 @@ Seçimden memnun değil misiniz? Takipçilerini yanınızda götürürken her za
 
 KÂR AMACI GÜTMEYEN NİTELİKTE
 
-Mastodon, ABD ve Almanya'da kayıtlı bir kâr amacı kuruluştur. Motivasyonumuz platformdan maddi kazanç elde etmek değil, platform için en iyisini yapmaktır.
+Pirtch, ABD ve Almanya'da kayıtlı bir kâr amacı kuruluştur. Motivasyonumuz platformdan maddi kazanç elde etmek değil, platform için en iyisini yapmaktır.
 
 TIME, Forbes, Wired, The Guardian, CNN, The Verge, TechCrunch, Financial Times, Gizmodo, PCMAG.com, ve çok daha fazla yayında bize yer verildi.

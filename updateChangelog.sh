@@ -1,6 +1,6 @@
 #!/bin/bash
 
-version=$(grep 'versionCode' mastodon/build.gradle | cut -w -f 3)
+version=$(grep 'versionCode' pirtch/build.gradle | cut -w -f 3)
 pushd "fastlane/metadata/android/en-US/changelogs"
 newFile="$version.txt"
 vim "$newFile" || exit 1

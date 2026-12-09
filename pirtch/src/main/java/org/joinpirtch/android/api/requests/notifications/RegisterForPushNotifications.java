@@ -1,0 +1,39 @@
+package org.joinpirtch.android.api.requests.notifications;
+
+import org.joinpirtch.android.api.PirtchAPIRequest;
+import org.joinpirtch.android.model.PushSubscription;
+
+public class RegisterForPushNotifications extends PirtchAPIRequest<PushSubscription>{
+	public RegisterForPushNotifications(String endpoint, String encryptionKey, String authKey, PushSubscription.Alerts alerts, PushSubscription.Policy policy, String accountID, boolean standard){
+		super(HttpMethod.POST, "/push/subscription", PushSubscription.class);
+		Request r=new Request();
+		r.subscription.endpoint=endpoint;
+		r.data.alerts=alerts;
+		r.policy=policy;
+		r.subscription.keys.p256dh=encryptionKey;
+		r.subscription.keys.auth=authKey;
+		r.subscription.standard=standard;
+		setRequestBody(r);
+	}
+
+	private static class Request{
+		public Subscription subscription=new Subscription();
+		public Data data=new Data();
+		public PushSubscription.Policy policy;
+
+		private static class Keys{
+			public String p256dh;
+			public String auth;
+		}
+
+		private static class Subscription{
+			public String endpoint;
+			public Keys keys=new Keys();
+			public boolean standard;
+		}
+
+		private static class Data{
+			public PushSubscription.Alerts alerts;
+		}
+	}
+}
