@@ -1,42 +1,86 @@
-# Pirtch for Android
+<p align="center">
+  <img src="fastlane/metadata/android/en-US/images/icon.png" alt="Pirtch logo: a blue bird perched on a black branch, holding an olive branch" width="160">
+</p>
 
-Pirtch for Android is a fork of [Mastodon for Android](https://github.com/mastodon/mastodon-android).
+<h1 align="center">Pirtch for Android</h1>
 
-[![Crowdin](https://badges.crowdin.net/mastodon-for-android/localized.svg)](https://crowdin.com/project/mastodon-for-android)
+<p align="center">
+  A decentralized social network client for Android.
+</p>
 
-[<img src="https://fdroid.gitlab.io/artwork/badge/get-it-on.png"
-     alt="Get it on F-Droid"
-     height="80">](https://f-droid.org/packages/org.joinmastodon.android/)
-[<img src="https://play.google.com/intl/en_us/badges/images/generic/en-play-badge.png"
-     alt="Get it on Google Play"
-     height="80">](https://play.google.com/store/apps/details?id=org.joinmastodon.android)
+## About
 
-You can also get the APK from the [the Releases section](https://github.com/mastodon/mastodon-android/releases/latest).
+Pirtch for Android is a client for decentralized social networks built on open, federated protocols. With one account you can follow people across the fediverse, read your home timeline in chronological order, and post text, images, video, audio and polls to your followers or to the public.
 
-## Introduction
+This project is a fork of [Mastodon for Android](https://github.com/mastodon/mastodon-android), rebranded as Pirtch.
 
-This is the repository for the official Android app for Pirtch.
+## Features
 
-Please note that this app is intended to be used with Pirtch servers. Our team does not have bandwidth to ensure compatibility with other server software, which means that unsolicited pull requests focused on that goal will most likely be closed.
-
-## Contributing
-
-First, please read the Pirtch project [Contributing guide](https://github.com/mastodon/.github/blob/main/CONTRIBUTING.md).
-
-Note that user interface changes for our official apps are carried out through a design process that involves core team review - most changes of this kind will not be accepted as community contributions; if they are accepted, they will take time to go through this review.
-
-If you would like to help translate the app into your language, please go to [Crowdin](https://crowdin.com/project/mastodon-for-android). If your language is not listed in the Crowdin project, please create an issue and we will add it. Please do not create pull requests that modify `strings.xml` files for languages other than English.
+- **Chronological home feed** with no algorithms, ads or clickbait
+- **Explore** trending posts, hashtags, links and people
+- **Post** with threads, polls, content warnings, and high-quality images, video and audio
+- **Follow hashtags** to keep up with topics in real time
+- **Lists and filters** to organize who you follow and hide words or phrases you don't want to see
+- **Notifications**, including an optional bell to be notified whenever a specific person posts
+- **Multiple accounts** with quick switching between them
+- **QR codes** to share and scan profiles
+- **Themes** that follow your device's color scheme, in light or dark mode
+- **Translations** into dozens of languages (see [Translations](#translations))
 
 ## Building
 
-As this app is using Java 17 features, you need JDK 17 or newer to build it. Other than that, everything is pretty standard. You can either import the project into Android Studio and build it from there, or run the following command in the project directory:
+### Requirements
+
+- JDK 21 (CI uses Temurin 21; the app's Java source level is 17)
+- Android SDK with platform `android-37.0` (compile SDK 37, target SDK 37, minimum SDK 23)
+- Gradle 8.13 via the included wrapper, with Android Gradle Plugin 8.13.2
+
+### Build from the command line
+
+Clone the repository and point Gradle at your Android SDK:
+
+```shell
+git clone https://github.com/mickpister/pirtch-android.git
+cd pirtch-android
+echo "sdk.dir=$ANDROID_SDK_ROOT" > local.properties
+```
+
+Then run the same checks CI runs (build the debug APK, run unit tests and lint):
+
+```shell
+./gradlew --no-daemon assembleDebug testDebugUnitTest lintDebug
+```
+
+The debug APK is written to `pirtch/build/outputs/apk/debug/`.
+
+To build a release APK instead:
 
 ```shell
 ./gradlew assembleRelease
 ```
 
-## License
+You can also open the project in Android Studio and build the `pirtch` app module from there.
 
-This project is released under the [GPL-3 License](./LICENSE).
+## Contributing
+
+Contributions are welcome through [pull requests](https://github.com/mickpister/pirtch-android/pulls) against the `master` branch. To report a bug or suggest an improvement, open a pull request describing it (GitHub Issues are currently disabled for this repository). Please keep each pull request focused on a single change and make sure the build, unit tests and lint pass locally before submitting:
+
+```shell
+./gradlew --no-daemon assembleDebug testDebugUnitTest lintDebug
+```
+
+## Translations
+
+The app's strings live in `pirtch/src/main/res/values/strings.xml` (English). Existing translations are in the `pirtch/src/main/res/values-<locale>/` folders, and translated store descriptions are in `fastlane/metadata/android/`. To improve or add a translation, open a pull request that updates the relevant files.
+
+## Distribution
+
+Pirtch for Android is intended for distribution as a free APK through [F-Droid](https://f-droid.org/) and other free APK stores. It is not published on Google Play.
+
+## License and attribution
+
+Pirtch for Android is free software released under the [GNU General Public License v3.0](./LICENSE), the same license as the upstream project.
+
+It is a fork of [Mastodon for Android](https://github.com/mastodon/mastodon-android). Copyright for the original work belongs to Mastodon gGmbH and the upstream contributors.
 
 The Mastodon name and logo are trademarks. If you intend to redistribute a modified version of this app, use a unique name and icon for your app that does not mistakenly imply any official connection with or endorsement by the Mastodon non-profit organisation.
