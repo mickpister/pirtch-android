@@ -43,5 +43,5 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: debug-apk
-          path: mastodon/build/outputs/apk/debug/*.apk
+          path: pirtch/build/outputs/apk/debug/*.apk
           if-no-files-found: warn
